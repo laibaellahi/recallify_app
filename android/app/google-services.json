@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "368969243888",
+    "project_id": "quiz-app-ed125",
+    "storage_bucket": "quiz-app-ed125.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368969243888:android:e780a15a8703be3f983635",
+        "android_client_info": {
+          "package_name": "com.example.flashcard_quiz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-iBM0uaRGHB0WNhuGS7GjsfY33Ouc58c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
